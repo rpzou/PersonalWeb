@@ -206,7 +206,10 @@
 <script>
   (function () {
     document.getElementById('y').textContent = new Date().getFullYear();
-    document.getElementById('d').textContent = '2026-07-16';
+    
+    const lastMod = new Date(document.lastModified);
+    const formatted = lastMod.toISOString().split('T')[0];
+    document.getElementById('d').textContent = formatted;
   })();
 </script>
 </body>
